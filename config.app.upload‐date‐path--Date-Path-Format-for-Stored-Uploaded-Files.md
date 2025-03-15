@@ -1,4 +1,4 @@
-# Date path settings for uploaded files
+# Date Path Format for Stored Uploaded Files
 
 ## Background
 In some application scenarios, we need to save uploaded files to specific date paths for easy management and querying.
